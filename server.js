@@ -1,5 +1,7 @@
 const express = require('express');
 const app = express();
+const http = require('http');
+const hostname = '13.60.99.119';
 const port = 3000;
 
 let todos = [];
@@ -28,5 +30,6 @@ app.delete('/api/todos/:id', (req, res) => {
 });
 
 app.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
+  console.log(`Server running at http://${hostname}:${port}`);
 });
+
